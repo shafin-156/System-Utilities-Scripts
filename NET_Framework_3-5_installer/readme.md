@@ -18,7 +18,7 @@ An automated Windows Batch (`.cmd`) script to install **.NET Framework 3.5** (`N
 
 ## Requirements
 
-* **OS:** Windows 10 or Windows 11 (with `.iso` mounting support via PowerShell `Mount-DiskImage`).
+* **OS:** **[Windows 10 or Windows 11](https://www.microsoft.com/en-us/software-download/)** (with `.iso` mounting support via PowerShell `Mount-DiskImage`).
 * **Source:** A valid Windows 10 or Windows 11 installation `.iso` containing `sources\sxs` with the `.NET Framework 3.5` package.
 * **Privileges:** Administrator rights (prompted automatically).
 
